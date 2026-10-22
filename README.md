@@ -59,11 +59,19 @@ Membership and rank-order stability of creator communities across enterprises ov
 Accepted for oral presentation at **ECIR 2026 (IR-for-Good Track)**.
 
 ```bibtex
-@article{alipour2026attention,
-  title={When Attention Becomes Exposure in Generative Search},
-  author={Alipour, Shayan and Kargar, Mehdi and Zihayat, Morteza},
-  journal={arXiv preprint arXiv:2601.01750},
-  year={2026}
+@inproceedings{alipour2026attention,
+author = {Alipour, Shayan and Kargar, Mehdi and Zihayat, Morteza},
+title = {When Attention Becomes Exposure in Generative Search},
+year = {2026},
+isbn = {978-3-032-21323-5},
+publisher = {Springer-Verlag},
+address = {Berlin, Heidelberg},
+url = {https://doi.org/10.1007/978-3-032-21324-2_39},
+doi = {10.1007/978-3-032-21324-2_39},
+booktitle = {Advances in Information Retrieval: 48th European Conference on Information Retrieval, ECIR 2026, Delft, The Netherlands, March 29 – April 2, 2026, Proceedings, Part III},
+pages = {521–528},
+numpages = {8},
+keywords = {Generative Search, Exposure Bias, Attention Economy}
 }
 ```
 
